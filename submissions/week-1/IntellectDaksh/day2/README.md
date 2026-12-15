@@ -1,10 +1,10 @@
-﻿# Lumora - Brand Identity (Week 1 Day 2)
+﻿# nook. - Brand Identity (Week 1 Day 2)
 
 - **Name / GitHub:** Daksh Agrawal (@IntellectDaksh)
-- **Original Everyday Object:** Smart Hostel Desk Lamp
-- **Brand Name:** Lumora
-- **Tagline:** Light that paces your focus.
+- **Original Everyday Object:** Hostel Desk Lamp
+- **Brand Name:** nook.
+- **Tagline:** Warm light for late nights.
 - **Figma File Link:** https://www.figma.com/design/Bh0aMsIlHlfAtdmhsTtRH8
 
 ## Brand Identity Summary
-Lumora (from *lumen* + *aura*) turns harsh late-night hostel desks into calm, eye-safe focus zones with warm tungsten dimming, subtle Pomodoro lighting cues, and a clutter-free USB-C base. Its personality is **Calm, Thoughtful, and Dependable**.
+**nook.** is a compact desk lamp built for cramped hostel tables. Instead of harsh overhead tube lights or bloated smart-home apps, it pairs a weighted matte metal base, a single physical dimmer dial, and a 2700K warm tungsten glow so students get a quiet, eye-safe corner for late-night study. Its personality is **Quiet, Warm, and Honest**.
