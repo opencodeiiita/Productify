@@ -4,7 +4,7 @@
 - **Original Everyday Object:** Sunglasses
 - **Brand Name:** SOLKAR
 - **Tagline:** "Fix the frame. Save the ocean."
-- **Figma File Link:** https://www.figma.com/design/bvkV2lGbOnViqUwhxVV4fh
+- **Figma File Link:** https://www.figma.com/design/cvTLU6Ofowozh3ft3eNJvq
 
 ## Brand Identity Summary
 
@@ -71,4 +71,4 @@ Modular sunglasses made from certified recycled ocean plastic. Interchangeable t
 
 ---
 
-*Built with care for Week 1 Day 2 of Productify. Figma file: https://www.figma.com/design/bvkV2lGbOnViqUwhxVV4fh*
+*Built with care for Week 1 Day 2 of Productify. Figma file: https://www.figma.com/design/cvTLU6Ofowozh3ft3eNJvq*
