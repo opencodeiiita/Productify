@@ -27,6 +27,4 @@
   7. Footer (wordmark, nav links, contact/social links, copyright)
 - **Reviewer Focus Notes:** Check grid alignment, 8 px vertical rhythm, and section hierarchy ahead of high-fidelity styling.
 
-## AI Usage Disclosure
 
-Figma layout frames, structure, and documentation were scaffolded with AI assistance (Figma MCP); final curation, design decisions, and sharing settings are reviewed by the contributor.
