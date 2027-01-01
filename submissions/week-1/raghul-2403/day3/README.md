@@ -8,4 +8,3 @@ Six illustrated studies trace the colours and shapes in Offtrail’s framed Hima
 
 ![Offtrail visual references](preview.png)
 
-Codex generated the artwork and copy and assembled this board in Figma.
