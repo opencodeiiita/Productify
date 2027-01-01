@@ -9,4 +9,3 @@ Offtrail takes its name from the unexpected view around a bend in a trail. Each 
 
 ![Offtrail wordmark, mountain illustration, brand personality and five colour swatches](preview.png)
 
-This is an AI-generated example created with Codex in Figma.
