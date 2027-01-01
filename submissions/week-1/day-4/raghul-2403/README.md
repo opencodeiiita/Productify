@@ -8,4 +8,3 @@ A narrow gap between the two peaks traces a trail. The orange sun stays visible 
 
 ![Offtrail logo and brand board](preview.png)
 
-Codex generated the artwork and copy and assembled this board in Figma.
