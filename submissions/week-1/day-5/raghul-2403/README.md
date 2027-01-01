@@ -8,4 +8,3 @@ Offtrail pairs each framed Himalayan landscape with the story of the trail that 
 
 ![Offtrail final brand identity](preview.png)
 
-Codex generated the artwork and copy and assembled this board in Figma.
