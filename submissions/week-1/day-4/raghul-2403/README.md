@@ -8,3 +8,5 @@ A narrow gap between the two peaks traces a trail. The orange sun stays visible 
 
 ![Offtrail logo and brand board](preview.png)
 
+I used AI for guidelines
+
