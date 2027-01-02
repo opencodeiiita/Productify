@@ -4,7 +4,7 @@
 - **GitHub Username:** lakshanadevi70
 - **Brand Name:** Tasty Eats
 - **Selected Page:** Product Detail Page
-- **Figma Link:** (https://www.figma.com/design/AAMxBsmf02qXwjH2GTpzrD/Food-App?node-id=0-1&m=dev&t=xBBMMqwIp14ZRT2g-1)
+- **Figma Link:** https://www.figma.com/design/AAMxBsmf02qXwjH2GTpzrD/Food-App?node-id=100-216&m=dev&t=8Ya9g9OPlptRaVSR-1
 
 ## Description
 
